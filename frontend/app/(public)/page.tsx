@@ -162,12 +162,12 @@ const Hero = () => {
             Find shops, create hangouts, and connect with people in your area.
           </p>
           <div className="hero-btns mt-8 flex flex-wrap justify-center gap-3">
-            <Link href="/hangouts">
+            <Link href="#">
               <Button className="rounded-full bg-landing-gold px-8 py-3 text-sm font-semibold text-white shadow-lg shadow-landing-gold/20 hover:bg-landing-gold/90">
                 Explore Hangouts <ArrowRight className="ml-1 h-4 w-4" />
               </Button>
             </Link>
-            <Link href="/signup">
+            <Link href="#">
               <Button
                 variant="outline"
                 className="rounded-full border-landing-gold/30 px-8 py-3 text-sm font-semibold text-landing-text hover:text-landing-text hover:bg-landing-gold/5"
