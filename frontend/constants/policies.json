@@ -1,0 +1,126 @@
+{
+  "effectiveDate": "January 1, 2024",
+  "lastUpdated": "March 21, 2026",
+  "sections": [
+    {
+      "id": "information-collection",
+      "title": "1. Information We Collect",
+      "content": [
+        "We collect different types of information to provide and improve your experience on chuoms:",
+        "• Personal Information: Name, phone number, email address, profile photo, and account credentials.",
+        "• Profile Information: Interests, preferences, bio, and activity history (e.g., hangouts joined or created).",
+        "• Location Data: Approximate or precise location (with your permission) to help you discover nearby places and people.",
+        "• Content You Share: Photos, posts, reviews, messages, and any content you upload to the platform.",
+        "• Usage Data: Device information, IP address, browser type, and how you interact with the platform.",
+        "• Communication Data: Messages, feedback, or support inquiries sent through chuoms.",
+        "• Cookies & Tracking Data: Information collected through cookies and similar technologies to enhance performance and user experience."
+      ]
+    },
+    {
+      "id": "information-use",
+      "title": "2. How We Use Your Information",
+      "content": [
+        "We use your information to:",
+        "• Create and manage your account.",
+        "• Help you discover nearby places, events, and people.",
+        "• Enable you to create, join, and manage hangouts.",
+        "• Facilitate communication between users.",
+        "• Personalize recommendations based on your activity and preferences.",
+        "• Improve platform performance, features, and user experience.",
+        "• Maintain safety, detect fraud, and enforce community guidelines.",
+        "• Send notifications such as updates, reminders, and important announcements.",
+        "• Comply with legal and regulatory obligations."
+      ]
+    },
+    {
+      "id": "information-sharing",
+      "title": "3. Information Sharing",
+      "content": [
+        "We only share your information in limited situations:",
+        "• Other Users: Your profile, posts, and public activity may be visible to other users depending on your privacy settings.",
+        "• Service Providers: Trusted third parties who help operate the platform (e.g., hosting, analytics, messaging services).",
+        "• Legal Requirements: When required by law, regulation, or legal process.",
+        "• Safety & Protection: To investigate violations, prevent harm, or enforce our terms.",
+        "• Business Transfers: In case of mergers or acquisitions, your data may be transferred with appropriate safeguards.",
+        "We do not sell your personal data to advertisers or third parties."
+      ]
+    },
+    {
+      "id": "data-security",
+      "title": "4. Data Security",
+      "content": [
+        "We take reasonable measures to protect your information:",
+        "• Encryption of data in transit and secure storage practices.",
+        "• Access controls to limit who can view or process data.",
+        "• Monitoring systems to detect and prevent unauthorized access.",
+        "• Regular updates and security improvements.",
+        "However, no system is completely secure, and we cannot guarantee absolute protection."
+      ]
+    },
+    {
+      "id": "data-retention",
+      "title": "5. Data Retention",
+      "content": [
+        "We retain your information only as long as necessary:",
+        "• Active Accounts: Data is retained while your account is active.",
+        "• Inactive Accounts: Data may be retained for a limited period before deletion or anonymization.",
+        "• Legal Obligations: Some data may be retained longer to comply with legal requirements or resolve disputes.",
+        "After this period, data is securely deleted or anonymized."
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "6. Your Rights",
+      "content": [
+        "You have control over your personal data:",
+        "• Access: Request a copy of your data.",
+        "• Update: Edit or correct your information.",
+        "• Delete: Request account or data deletion.",
+        "• Control Visibility: Manage what information is visible to others.",
+        "• Withdraw Consent: Disable certain permissions like location access.",
+        "To exercise your rights, contact us at hello@chuoms.com."
+      ]
+    },
+    {
+      "id": "cookies-tracking",
+      "title": "7. Cookies & Tracking",
+      "content": [
+        "We use cookies and similar technologies to:",
+        "• Keep you logged in and maintain sessions.",
+        "• Analyze usage and improve performance.",
+        "• Remember your preferences.",
+        "• Enhance discovery and recommendations.",
+        "You can manage or disable cookies in your browser settings, though some features may be affected."
+      ]
+    },
+    {
+      "id": "safety-community",
+      "title": "8. Safety & Community Guidelines",
+      "content": [
+        "chuoms is designed to be a safe and respectful platform:",
+        "• We monitor activity to prevent abuse, harassment, and harmful behavior.",
+        "• Users can report inappropriate content or interactions.",
+        "• We may review content and take action, including suspending accounts that violate guidelines.",
+        "• We encourage responsible and respectful interactions within the community."
+      ]
+    },
+    {
+      "id": "changes-policy",
+      "title": "9. Changes to this Policy",
+      "content": [
+        "We may update this Privacy Policy periodically.",
+        "Significant changes will be communicated through the platform or via email.",
+        "We encourage you to review this policy regularly."
+      ]
+    },
+    {
+      "id": "contact-us",
+      "title": "10. Contact Us",
+      "content": [
+        "If you have any questions or concerns about this Privacy Policy:",
+        "Email: hello@chuoms.com",
+        "We aim to respond within a reasonable timeframe."
+      ]
+    }
+  ]
+}
